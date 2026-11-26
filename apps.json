@@ -366,6 +366,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.0.0",
+          "date": "2026-11-26T21:45:25+0000",
+          "localizedDescription": "Updated to 2.0.0",
+          "downloadURL": "https://release-assets.githubusercontent.com/github-production-release-asset/182502850/2c974781-84b5-4dd5-a0de-e62d7712adb7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-26T22%3A28%3A40Z&rscd=attachment%3B+filename%3DGopeed-v2.0.0-ios.ipa&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-26T21%3A27%3A44Z&ske=2026-11-26T22%3A28%3A40Z&sks=b&skv=2018-11-09&sig=pdpJnQtMvRZAKuZfa0vEHCwuuwe%2BFAS37G7dGfuak4k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTczMTMyNSwibmJmIjoxNzk1NzI5NTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eZzgZpaOobgnj6xftXefsn34W1vrevnqN9GmEH5uOac&response-content-disposition=attachment%3B%20filename%3DGopeed-v2.0.0-ios.ipa&response-content-type=application%2Foctet-stream",
+          "size": 41143421,
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.9.3",
           "date": "2026-06-13T12:52:49+0000",
           "localizedDescription": "Updated to 1.9.3",
